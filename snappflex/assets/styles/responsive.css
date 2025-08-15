@@ -1,0 +1,112 @@
+@media(max-width:1200px) {
+    .wrapper {
+       padding:20px 10px;
+    }
+    .header{
+        padding:15px;
+    }
+    .hero_section .hero_section__content {
+        width: 100%;
+        padding-right: 50px;
+    }
+    .hero_section .hero_section__content .hero_section__link .button__link {
+        width: 100%
+    }
+    .hero_section .hero_section__banner {
+        display: none;
+    }
+    .store ul li img {
+        width: 100%
+    }
+}
+@media(max-width:1030px) {
+    .apps ul a {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+    .two_col_box .two_col_box__content {
+        width: 50%;
+        padding-left: 90px;
+    }
+}
+@media(max-width:980px) {
+   
+    .header .header__flex {
+        display: flex;
+        justify-content: space-between;
+        flex-direction: row-reverse;
+    }
+    .header .main_menu {
+        display: none
+    }
+    .header .mobile_main_menu {
+        display: inline-block
+    } 
+    .store{
+        padding: 30px 0;
+    } 
+    .store ul{
+        flex-wrap: wrap;
+    }
+    .store ul li {
+        width: 40%;
+        padding: 0 10px;
+    }
+    .apps ul li a h5 {
+        display: none;
+    }
+    .apps ul li a p {
+        display: none;
+    }
+    .two_col_box {
+        display: block;
+    }
+    .two_col_box img {
+        width: 100%;
+        height: auto;
+        display: block;
+        margin: 0 auto;
+    }
+    .two_col_box .two_col_box__content {
+        width: 100%;
+        padding: 10px 10px;
+    }
+    .features {
+        margin-top: 0;
+    }
+    .features ul {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    .features ul li {
+        width: 50%;
+        padding: 10px;
+    }
+    .features ul li .image {
+        width: 100%;
+        border-radius: 8px;
+    }
+    .light_bg .driver_features ul li {
+        width: 100%;
+    }
+    .light_bg .driver_features ul li:nth-child(odd) {
+        padding-left: 0
+    }
+    .footer ul {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 20px;
+        padding: 25px 0
+    }
+}
+@media(max-width:530px) {
+          .wrapper {
+       padding:10px 5px;
+    }
+    .features ul li {
+        width: 100%;
+        padding: 5px;
+    }   
+}
